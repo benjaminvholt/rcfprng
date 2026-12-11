@@ -1,0 +1,33 @@
+benjamin@blue:~/Desktop/Research/PRNG/github/5C_statistical_randomness$ ./practrand_rcfi32_raw_decimal 0xa199fdbef431b39b | ./RNG_test stdin32 -tlmax 2TB
+RNG_test using PractRand version 0.96
+RNG = RNG_stdin32, seed = unknown
+test set = core, folding = standard (32 bit)
+
+rng=RNG_stdin32, seed=unknown
+length= 256 megabytes (2^28 bytes), time= 3.6 seconds
+  no anomalies in 156 test result(s)
+
+rng=RNG_stdin32, seed=unknown
+length= 512 megabytes (2^29 bytes), time= 7.5 seconds
+  no anomalies in 167 test result(s)
+
+rng=RNG_stdin32, seed=unknown
+length= 1 gigabyte (2^30 bytes), time= 14.9 seconds
+  Test Name                         Raw       Processed     Evaluation       
+  FPF/16:cross                      R=  +7.3  p =  1.7e-6   suspicious       
+  ...and 177 test result(s) without anomalies
+
+rng=RNG_stdin32, seed=unknown
+length= 2 gigabytes (2^31 bytes), time= 29.3 seconds
+  Test Name                         Raw       Processed     Evaluation       
+  FPF/16:cross                      R=  +9.7  p =  1.6e-8   very suspicious  
+  ...and 188 test result(s) without anomalies
+
+rng=RNG_stdin32, seed=unknown
+length= 4 gigabytes (2^32 bytes), time= 57.8 seconds
+  Test Name                         Raw       Processed     Evaluation       
+  FPF/16:cross                      R= +20.4  p =  1.5e-17    FAIL !         
+  ...and 198 test result(s) without anomalies
+
+benjamin@blue:~/Desktop/Research/PRNG/github/5C_statistical_randomness$ 
+

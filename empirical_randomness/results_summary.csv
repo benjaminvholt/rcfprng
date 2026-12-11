@@ -1,0 +1,89 @@
+run_id,generator_variant,test_suite,stream_orientation,seed,horizon_or_subtests,outcome,flagged_details,log_file
+1,Raw Floating-Point (32-bit),BigCrush,Forward,0x090424b268d5f9cb,160 statistics,OUTLIER,"Test 11 CollisionOver (t=3, p=2.8e-4)",bigcrush_logs/rcfi32_raw_decimal/forward_1.txt
+2,Raw Floating-Point (32-bit),BigCrush,Forward,0x9329472268a1588d,160 statistics,PASS,None,bigcrush_logs/rcfi32_raw_decimal/forward_2.txt
+3,Raw Floating-Point (32-bit),BigCrush,Reverse,0x92bd5214745feb7e,160 statistics,PASS,None,bigcrush_logs/rcfi32_raw_decimal/reverse_1.txt
+4,Raw Floating-Point (32-bit),BigCrush,Reverse,0x4e5c25f375e1ae56,160 statistics,OUTLIER,"Test 14 CollisionOver (t=14, p=0.9998)",bigcrush_logs/rcfi32_raw_decimal/reverse_2.txt
+5,Raw Floating-Point (32-bit),PractRand,Forward,0x0a57843ec8d6a753,8 GB (Failed),FAIL,"FPF/16:cross FAIL !! at 8 GB (p=7.9e-23), VERY SUSPICIOUS at 4 GB (p=3.4e-10)",practrand_logs/rcfi32_raw_decimal/2TB_forward_1.txt
+6,Raw Floating-Point (32-bit),PractRand,Forward,0xa199fdbef431b39b,4 GB (Failed),FAIL,FPF/16:cross FAIL ! at 4 GB (p=1.5e-17),practrand_logs/rcfi32_raw_decimal/2TB_forward_2.txt
+7,Raw Floating-Point (32-bit),PractRand,Reverse,0x59b62d1abd71a9f5,2 TB,PASS,"At 2 TB: DC6-9x1Bytes-1 (p=5.3e-4, unusual)",practrand_logs/rcfi32_raw_decimal/2TB_reverse_1.txt
+8,Raw Floating-Point (32-bit),PractRand,Reverse,0x4d88fc656505ed69,2 TB,PASS,"At 2 TB: BCFN(2+2,13-0U) (p=1.4e-4, unusual)",practrand_logs/rcfi32_raw_decimal/2TB_reverse_2.txt
+9,Weyl Floating-Point (32-bit),BigCrush,Forward,0xeb1751b1583652fc,160 statistics,PASS,None,bigcrush_logs/rcfi32_weyl_decimal/forward_1.txt
+10,Weyl Floating-Point (32-bit),BigCrush,Forward,0x396e3c2d103025c1,160 statistics,PASS,None,bigcrush_logs/rcfi32_weyl_decimal/forward_2.txt
+11,Weyl Floating-Point (32-bit),BigCrush,Reverse,0x7f115d47eaa0590a,160 statistics,OUTLIER,"Test 18 BirthdaySpacings (t=8, p=7.2e-4); Test 89 PeriodsInStrings (r=20, p=8.9e-4)",bigcrush_logs/rcfi32_weyl_decimal/reverse_1.txt
+12,Weyl Floating-Point (32-bit),BigCrush,Reverse,0x4f120826c70edc96,160 statistics,PASS,None,bigcrush_logs/rcfi32_weyl_decimal/reverse_2.txt
+13,Weyl Floating-Point (32-bit),PractRand,Forward,0xd99c8227b7c82757,2 TB,PASS,"Clean at 2 TB (transient unusual at 4 GB: [Low8/32]BCFN(2+3,13-1U), p=1-2.5e-4)",practrand_logs/rcfi32_weyl_decimal/2TB_forward_1.txt
+14,Weyl Floating-Point (32-bit),PractRand,Forward,0x77df6a852d0a0597,2 TB,PASS,None,practrand_logs/rcfi32_weyl_decimal/2TB_forward_2.txt
+15,Weyl Floating-Point (32-bit),PractRand,Reverse,0xaa31be2a98c7f149,2 TB,PASS,"Clean at 2 TB (transient unusual at 64 GB: [Low8/32]BCFN(2+0,13-0U), p=5.8e-4)",practrand_logs/rcfi32_weyl_decimal/2TB_reverse_1.txt
+16,Weyl Floating-Point (32-bit),PractRand,Reverse,0x0c4346c4a20c854b,2 TB,PASS,"Clean at 2 TB (transient unusual at 512 MB: DC6-9x1Bytes-1, p=1.3e-3)",practrand_logs/rcfi32_weyl_decimal/2TB_reverse_2.txt
+17,Raw Fixed-Precision (64-bit),PractRand,Forward,0x7e3e2395de0cf4e9,2 TB,PASS,"Clean at 2 TB (transient unusual at 1 GB: [Low1/64]Gap-16:B, p=6.1e-4; 128 GB: [Low4/64]BCFN(2+1,13-0U), p=1-3.5e-4)",practrand_logs/rcfi64_raw/forward_1.txt
+18,Raw Fixed-Precision (64-bit),PractRand,Forward,0xfacb7525f6a807d1,2 TB,PASS,None,practrand_logs/rcfi64_raw/forward_2.txt
+19,Raw Fixed-Precision (64-bit),PractRand,Reverse,0xdc69cc10a8cff800,2 TB,PASS,"At 2 TB: [Low4/64]BCFN(2+4,13-0U) (p=1-8.6e-5, unusual)",practrand_logs/rcfi64_raw/reverse_1.txt
+20,Raw Fixed-Precision (64-bit),PractRand,Reverse,0xc57d8f3791509ee2,2 TB,PASS,"Clean at 2 TB (transient mildly suspicious at 4 GB: [Low16/64]DC6-9x1Bytes-1, p=1-1.9e-4)",practrand_logs/rcfi64_raw/reverse_2.txt
+21,Raw Fixed-Precision (64-bit),BigCrush,Lower-Forward,0x9a50073191becb79,160 statistics,PASS,None,bigcrush_logs/rcfi64_raw/1_low_bits.txt
+22,Raw Fixed-Precision (64-bit),BigCrush,Lower-Forward,0x416491b6d6491d58,160 statistics,PASS,None,bigcrush_logs/rcfi64_raw/2_low_bits.txt
+23,Raw Fixed-Precision (64-bit),BigCrush,Lower-Reverse,0x4841c3d010e9f8f8,160 statistics,PASS,None,bigcrush_logs/rcfi64_raw/1_low_rev_bits.txt
+24,Raw Fixed-Precision (64-bit),BigCrush,Lower-Reverse,0x95f61e6c34f4b498,160 statistics,OUTLIER,Test 11 CollisionOver (p=1.3e-4),bigcrush_logs/rcfi64_raw/2_low_rev_bits.txt
+25,Raw Fixed-Precision (64-bit),BigCrush,Upper-Forward,0xa8b1f0770aa06206,160 statistics,PASS,None,bigcrush_logs/rcfi64_raw/1_high_bits.txt
+26,Raw Fixed-Precision (64-bit),BigCrush,Upper-Forward,0x2b635bedbf356404,160 statistics,PASS,None,bigcrush_logs/rcfi64_raw/2_high_bits.txt
+27,Raw Fixed-Precision (64-bit),BigCrush,Upper-Reverse,0xd8068565db26d86c,160 statistics,PASS,None,bigcrush_logs/rcfi64_raw/1_high_rev_bits.txt
+28,Raw Fixed-Precision (64-bit),BigCrush,Upper-Reverse,0xed4d5959b1e8f2e8,160 statistics,OUTLIER,Test 12 CollisionOver (p=1-2.1e-5),bigcrush_logs/rcfi64_raw/2_high_rev_bits.txt
+29,RCF Generator (64-bit + Weyl),BigCrush,Lower-Forward,0xccb09db8137ce32,160 statistics,PASS,None,bigcrush_logs/rcfi64/1_low_bits.txt
+30,RCF Generator (64-bit + Weyl),BigCrush,Lower-Forward,0x4f648bbff324ab82,160 statistics,PASS,None,bigcrush_logs/rcfi64/2_low_bits.txt
+31,RCF Generator (64-bit + Weyl),BigCrush,Lower-Forward,0x10f2c6c706232bc0,160 statistics,PASS,None,bigcrush_logs/rcfi64/3_low_bits.txt
+32,RCF Generator (64-bit + Weyl),BigCrush,Lower-Forward,0x55703239909605c0,160 statistics,PASS,None,bigcrush_logs/rcfi64/4_low_bits.txt
+33,RCF Generator (64-bit + Weyl),BigCrush,Lower-Forward,0x7b78470397769cf0,160 statistics,OUTLIER,Test 9 (p=1.3e-4),bigcrush_logs/rcfi64/5_low_bits.txt
+34,RCF Generator (64-bit + Weyl),BigCrush,Lower-Forward,0x7ca8adfb8bb102c4,160 statistics,PASS,None,bigcrush_logs/rcfi64/6_low_bits.txt
+35,RCF Generator (64-bit + Weyl),BigCrush,Lower-Forward,0x74fbae4bd4eac56d,160 statistics,OUTLIER,Test 87 (p=7.6e-4),bigcrush_logs/rcfi64/7_low_bits.txt
+36,RCF Generator (64-bit + Weyl),BigCrush,Lower-Forward,0xfcc525e2d357f219,160 statistics,OUTLIER,Test 77 (p=0.9994),bigcrush_logs/rcfi64/8_low_bits.txt
+37,RCF Generator (64-bit + Weyl),BigCrush,Lower-Forward,0x1aef599c148f7f74,160 statistics,OUTLIER,"Test 75 (p=6.5e-4), Test 78 (p=7.4e-4)",bigcrush_logs/rcfi64/9_low_bits.txt
+38,RCF Generator (64-bit + Weyl),BigCrush,Lower-Forward,0xc7dc56544953a9f0,160 statistics,OUTLIER,Test 42 (p=6.1e-5),bigcrush_logs/rcfi64/10_low_bits.txt
+39,RCF Generator (64-bit + Weyl),BigCrush,Upper-Forward,0xb836088e950be24b,160 statistics,PASS,None,bigcrush_logs/rcfi64/1_high_bits.txt
+40,RCF Generator (64-bit + Weyl),BigCrush,Upper-Forward,0x221e18caac8970f6,160 statistics,PASS,None,bigcrush_logs/rcfi64/2_high_bits.txt
+41,RCF Generator (64-bit + Weyl),BigCrush,Upper-Forward,0xf927ed4c2e86c8ef,160 statistics,PASS,None,bigcrush_logs/rcfi64/3_high_bits.txt
+42,RCF Generator (64-bit + Weyl),BigCrush,Upper-Forward,0xec552dc6f5633759,160 statistics,PASS,None,bigcrush_logs/rcfi64/4_high_bits.txt
+43,RCF Generator (64-bit + Weyl),BigCrush,Upper-Forward,0x5dfc369cd2b013,160 statistics,PASS,None,bigcrush_logs/rcfi64/5_high_bits.txt
+44,RCF Generator (64-bit + Weyl),BigCrush,Upper-Forward,0xf348dffa55f9e36e,160 statistics,PASS,None,bigcrush_logs/rcfi64/6_high_bits.txt
+45,RCF Generator (64-bit + Weyl),BigCrush,Upper-Forward,0xe9e78e41f8fd92a7,160 statistics,PASS,None,bigcrush_logs/rcfi64/7_high_bits.txt
+46,RCF Generator (64-bit + Weyl),BigCrush,Upper-Forward,0x862d1028da3da95f,160 statistics,PASS,None,bigcrush_logs/rcfi64/8_high_bits.txt
+47,RCF Generator (64-bit + Weyl),BigCrush,Upper-Forward,0x5fb58663affc135,160 statistics,PASS,None,bigcrush_logs/rcfi64/9_high_bits.txt
+48,RCF Generator (64-bit + Weyl),BigCrush,Upper-Forward,0xd68448bba08afde1,160 statistics,PASS,None,bigcrush_logs/rcfi64/10_high_bits.txt
+49,RCF Generator (64-bit + Weyl),BigCrush,Lower-Reverse,0x6ce1481d69ccb823,160 statistics,PASS,None,bigcrush_logs/rcfi64/1_low_rev_bits.txt
+50,RCF Generator (64-bit + Weyl),BigCrush,Lower-Reverse,0x9d85da0360cc5296,160 statistics,PASS,None,bigcrush_logs/rcfi64/2_low_rev_bits.txt
+51,RCF Generator (64-bit + Weyl),BigCrush,Lower-Reverse,0xf3169075d9e35942,160 statistics,PASS,None,bigcrush_logs/rcfi64/3_low_rev_bits.txt
+52,RCF Generator (64-bit + Weyl),BigCrush,Lower-Reverse,0xbd2de48ca773fc26,160 statistics,PASS,None,bigcrush_logs/rcfi64/4_low_rev_bits.txt
+53,RCF Generator (64-bit + Weyl),BigCrush,Lower-Reverse,0xe58f86796d446cda,160 statistics,PASS,None,bigcrush_logs/rcfi64/5_low_rev_bits.txt
+54,RCF Generator (64-bit + Weyl),BigCrush,Lower-Reverse,0x5352bd177d8ad6e2,160 statistics,PASS,None,bigcrush_logs/rcfi64/6_low_rev_bits.txt
+55,RCF Generator (64-bit + Weyl),BigCrush,Lower-Reverse,0x3e34772da7da9825,160 statistics,PASS,None,bigcrush_logs/rcfi64/7_low_rev_bits.txt
+56,RCF Generator (64-bit + Weyl),BigCrush,Lower-Reverse,0x9a1728e51ad4676e,160 statistics,PASS,None,bigcrush_logs/rcfi64/8_low_rev_bits.txt
+57,RCF Generator (64-bit + Weyl),BigCrush,Lower-Reverse,0x74f8e71241885e3d,160 statistics,PASS,None,bigcrush_logs/rcfi64/9_low_rev_bits.txt
+58,RCF Generator (64-bit + Weyl),BigCrush,Lower-Reverse,0xa0d45041dfb26c0,160 statistics,PASS,None,bigcrush_logs/rcfi64/10_low_rev_bits.txt
+59,RCF Generator (64-bit + Weyl),BigCrush,Upper-Reverse,0x213f98161a88ea5f,160 statistics,OUTLIER,Test 22 (p=2.9e-4),bigcrush_logs/rcfi64/1_high_rev_bits.txt
+60,RCF Generator (64-bit + Weyl),BigCrush,Upper-Reverse,0xfbd86b3524d9838d,160 statistics,PASS,None,bigcrush_logs/rcfi64/2_high_rev_bits.txt
+61,RCF Generator (64-bit + Weyl),BigCrush,Upper-Reverse,0x6c31e88b4268faf6,160 statistics,OUTLIER,Test 5 (p=9.4e-4),bigcrush_logs/rcfi64/3_high_rev_bits.txt
+62,RCF Generator (64-bit + Weyl),BigCrush,Upper-Reverse,0x57dd3b0a46be360,160 statistics,OUTLIER,Test 25 (p=0.9992),bigcrush_logs/rcfi64/4_high_rev_bits.txt
+63,RCF Generator (64-bit + Weyl),BigCrush,Upper-Reverse,0x65ea90107b281373,160 statistics,PASS,None,bigcrush_logs/rcfi64/5_high_rev_bits.txt
+64,RCF Generator (64-bit + Weyl),BigCrush,Upper-Reverse,0x63f6f6241ff18096,160 statistics,OUTLIER,Test 50 (p=1.9e-4),bigcrush_logs/rcfi64/6_high_rev_bits.txt
+65,RCF Generator (64-bit + Weyl),BigCrush,Upper-Reverse,0xdbbe74f2c21c030b,160 statistics,PASS,None,bigcrush_logs/rcfi64/7_high_rev_bits.txt
+66,RCF Generator (64-bit + Weyl),BigCrush,Upper-Reverse,0xdb39502158f12878,160 statistics,PASS,None,bigcrush_logs/rcfi64/8_high_rev_bits.txt
+67,RCF Generator (64-bit + Weyl),BigCrush,Upper-Reverse,0xbaa8c453c9bec90f,160 statistics,PASS,None,bigcrush_logs/rcfi64/9_high_rev_bits.txt
+68,RCF Generator (64-bit + Weyl),BigCrush,Upper-Reverse,0x8b4d059b93a9c7a2,160 statistics,OUTLIER,"Test 44 (p=9.9e-4), Test 61 (p=1-5.9e-5)",bigcrush_logs/rcfi64/10_high_rev_bits.txt
+69,RCF Generator (64-bit + Weyl),PractRand,Forward,0xfe2f18af412be0fb,32 TB,PASS,"Clean at 32 TB (transient unusual at 2 TB: [Low16/64]DC6-9x1Bytes-1, p=3.4e-3)",practrand_logs/rcfi64/32TB_forward_bits_1.txt
+70,RCF Generator (64-bit + Weyl),PractRand,Forward,0x4344d00146684552,2 TB,PASS,None,practrand_logs/rcfi64/2TB_forward_bits_2.txt
+71,RCF Generator (64-bit + Weyl),PractRand,Forward,0xcab513713230ed5,2 TB,PASS,"Clean at 2 TB (transient unusual at 512 GB: DC6-9x1Bytes-1, p=6.4e-4)",practrand_logs/rcfi64/2TB_forward_bits_3.txt
+72,RCF Generator (64-bit + Weyl),PractRand,Forward,0x61584d78888aad24,2 TB,PASS,None,practrand_logs/rcfi64/2TB_forward_bits_4.txt
+73,RCF Generator (64-bit + Weyl),PractRand,Forward,0x3b068b886a1f9bf3,2 TB,PASS,"Clean at 2 TB (transient unusual at 256 MB: [Low4/64]mod3n(5):(5,9-5), p=3.6e-5; [Low1/64]Gap-16:B, p=1-6.0e-4)",practrand_logs/rcfi64/2TB_forward_bits_5.txt
+74,RCF Generator (64-bit + Weyl),PractRand,Forward,0x887ab76b700dde02,2 TB,PASS,"Clean at 2 TB (transient unusual at 1 GB: BCFN(2+1,13-1U), p=1-5.3e-4; 4 GB: BCFN(2+0,13-0U), p=1-7.2e-4)",practrand_logs/rcfi64/2TB_forward_bits_6.txt
+75,RCF Generator (64-bit + Weyl),PractRand,Forward,0x92094dcececc1079,2 TB,PASS,None,practrand_logs/rcfi64/2TB_forward_bits_7.txt
+76,RCF Generator (64-bit + Weyl),PractRand,Forward,0xb5b10419bf131688,2 TB,PASS,None,practrand_logs/rcfi64/2TB_forward_bits_8.txt
+77,RCF Generator (64-bit + Weyl),PractRand,Forward,0xf13e10fa6c0350cf,2 TB,PASS,"Clean at 2 TB (transient unusual at 512 GB: [Low16/64]DC6-9x1Bytes-1, p=2.2e-3)",practrand_logs/rcfi64/2TB_forward_bits_9.txt
+78,RCF Generator (64-bit + Weyl),PractRand,Forward,0x9a4c148ade62e26e,2 TB,PASS,None,practrand_logs/rcfi64/2TB_forward_bits_10.txt
+79,RCF Generator (64-bit + Weyl),PractRand,Reverse,0x94a5f08f1d639eed,32 TB,PASS,"Clean at 32 TB (transient unusual at 512 MB: [Low16/64]BCFN(2+8,13-6U), p=6.9e-6, [Low16/64]DC6-9x1Bytes-1, p=2.4e-3; 16 GB: DC6-9x1Bytes-1, p=1-1.2e-3)",practrand_logs/rcfi64/32TB_reverse_bits_1.txt
+80,RCF Generator (64-bit + Weyl),PractRand,Reverse,0xd20498eda0bea750,2 TB,PASS,"Clean at 2 TB (transient unusual at 128 MB: [Low16/64]FPF/16:all, p=1-1.1e-4; 512 GB: [Low16/64]DC6-9x1Bytes-1, p=2.0e-3)",practrand_logs/rcfi64/2TB_reverse_bits_2.txt
+81,RCF Generator (64-bit + Weyl),PractRand,Reverse,0x28f4b1582a2f913d,2 TB,PASS,"Clean at 2 TB (transient unusual at 8 GB: BCFN(2+2,13-0U), p=3.1e-4)",practrand_logs/rcfi64/2TB_reverse_bits_3.txt
+82,RCF Generator (64-bit + Weyl),PractRand,Reverse,0xe1bad7ee5073ca92,2 TB,PASS,"Clean at 2 TB (transient unusual at 128 MB: [Low1/64]BCFN(2+1,13-6U), p=4.1e-4; 128 GB: [Low16/64]DC6-9x1Bytes-1, p=1.6e-3)",practrand_logs/rcfi64/2TB_reverse_bits_4.txt
+83,RCF Generator (64-bit + Weyl),PractRand,Reverse,0xf7f6fd70ba5c1d38,2 TB,PASS,None,practrand_logs/rcfi64/2TB_reverse_bits_5.txt
+84,RCF Generator (64-bit + Weyl),PractRand,Reverse,0x8273d45edc0182e6,2 TB,PASS,"Clean at 2 TB (transient unusual at 16 GB: [Low1/64]DC6-9x1Bytes-1, p=2.1e-3; 128 GB: [Low4/64]DC6-9x1Bytes-1, p=1-1.4e-3)",practrand_logs/rcfi64/2TB_reverse_bits_6.txt
+85,RCF Generator (64-bit + Weyl),PractRand,Reverse,0xc4da9335ec5c1db4,2 TB,PASS,"At 2 TB: [Low16/64]BCFN(2+3,13-0U) (p=1.5e-4, unusual)",practrand_logs/rcfi64/2TB_reverse_bits_7.txt
+86,RCF Generator (64-bit + Weyl),PractRand,Reverse,0x3914a1e417bfb497,2 TB,PASS,"Clean at 2 TB (transient unusual at 2 GB: [Low16/64]DC6-9x1Bytes-1, p=1-5.4e-4; 4 GB: p=1-1.8e-3)",practrand_logs/rcfi64/2TB_reverse_bits_8.txt
+87,RCF Generator (64-bit + Weyl),PractRand,Reverse,0x83d15fc2aa39d7f6,2 TB,PASS,None,practrand_logs/rcfi64/2TB_reverse_bits_9.txt
+88,RCF Generator (64-bit + Weyl),PractRand,Reverse,0x8850b21cb2ee5aaa,2 TB,PASS,"At 2 TB: [Low4/64]DC6-9x1Bytes-1 (p=3.5e-3, unusual)",practrand_logs/rcfi64/2TB_reverse_bits_10.txt

@@ -1,0 +1,15 @@
+=================================================================
+   RCFPRNG SERIAL CORRELATION & BYTE EQUIDISTRIBUTION REPORT     
+=================================================================
+
+1. LAG-1 SERIAL BIT-LEVEL TRANSITION CORRELATION
+   - [0->0]: 7996758 | [0->1]: 8000356
+   - [1->0]: 8000356 | [1->1]: 8002529
+   - Serial Correlation Coeff. (r1) : -0.000045 (Ideal: 0.000000)
+
+2. 8-BIT BYTE-LEVEL CHI-SQUARE EQUIDISTRIBUTION TEST (df = 255)
+   - Total Sampled Bytes            : 4000000
+   - Expected Bin Frequency         : 15625.000000
+   - Chi-Square Statistic (chi^2)   : 271.515136 (99% Range: 198.2 to 319.3)
+
+=================================================================

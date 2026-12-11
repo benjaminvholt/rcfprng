@@ -1,0 +1,3551 @@
+================================================================
+RUN 1/10 | MODE: reverse | SEED: 0xc799e9ee7954307f
+================================================================
+====================================================
+TestU01 Simulation Harness Target: RCFPRNG_PRE [32-bit] [Bit-Reversed]
+Initialization Seed Vector: 0xc799e9ee7954307f (14382784095431438463)
+Seeding Source: Command-Line Parameter
+====================================================
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting SmallCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,    d = 1073741824,    t = 2,    p = 1
+
+
+      Number of cells = d^t = 1152921504606846976
+      Lambda = Poisson mean =      27.1051
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :      27.11
+Total observed number                 :     113
+p-value of test                       : 8.6e-35    *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.16
+
+Generator state:
+
+
+
+
+***********************************************************
+Test sknuth_Collision calling smultin_Multinomial
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smultin_Multinomial test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,   d = 65536,   t =  2,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =         4294967296
+       Expected number per cell =  1 /  858.99346
+       EColl = n^2 / (2k) =  2910.383046
+       Hashing =   TRUE
+
+       Collision test,    Mu =      2909.2534,    Sigma =    53.8957
+
+-----------------------------------------------
+Test Results for Collisions
+
+Expected number of collisions = Mu    :     2909.25
+Observed number of collisions         :     2913
+p-value of test                       :    0.47
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :       4289970209
+  j =  1                              :          4994175
+  j =  2                              :             2911
+  j =  3                              :                1
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.10
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_Gap test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 22,   Alpha =        0,   Beta  = 0.00390625
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 1114
+Chi-square statistic                  : 3244.76
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.00
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_SimpPoker test:
+-----------------------------------------------
+   N =  1,  n = 400000,  r = 24,   d =   64,   k =   64
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   19
+Chi-square statistic                  :   13.14
+p-value of test                       :    0.83
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.77
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_CouponCollector test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 26,   d =   16
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   44
+Chi-square statistic                  :   61.26
+p-value of test                       :    0.04
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.63
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_MaxOft test:
+-----------------------------------------------
+   N =  1,  n = 2000000,  r =  0,   d = 100000,   t =  6
+
+      Number of categories = 100000
+      Expected number per category  = 20.00
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 99999
+Chi-square statistic                  :99461.70
+p-value of test                       :    0.89
+
+
+-----------------------------------------------
+Anderson-Darling statistic            :    0.14
+p-value of test                       :    0.86
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.57
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 27,  k = 256,  Alpha =      0,  Beta =  0.125
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   41
+Chi-square statistic                  :   47.96
+p-value of test                       :    0.21
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.92
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 20000,  r = 20,    s = 10,    L = 60,    k = 60
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    3
+Chi-square statistic                  :    3.32
+p-value of test                       :    0.34
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.48
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 20,   s = 10,   L = 300,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 2209
+Chi-square statistic                  : 2218.61
+p-value of test                       :    0.44
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.04
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 1000000,  r =  0,   s = 30,   L0 =  150,   L1 =  150
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   33.57
+p-value of test                       :    0.98
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   41.24
+p-value of test                       :    0.86
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :   75
+ChiSquare statistic                   :   72.53
+p-value of test                       :    0.56
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   44
+ChiSquare statistic                   :   60.07
+p-value of test                       :    0.05
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   26
+ChiSquare statistic                   :   13.62
+p-value of test                       :    0.98
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.73
+
+Generator state:
+
+
+
+
+
+========= Summary results of SmallCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        RCFPRNG_PRE [32-bit] [Bit-Reversed]
+ Number of statistics:  15
+ Total CPU time:   00:00:08.44
+ The following tests gave p-values outside [0.001, 0.9990]:
+ (eps  means a value < 1.0e-300):
+ (eps1 means a value < 1.0e-15):
+
+       Test                          p-value
+ ----------------------------------------------
+  1  BirthdaySpacings               8.6e-35
+  3  Gap                              eps  
+ ----------------------------------------------
+ All other tests were passed
+
+
+
+
+[Simulation Run Executed Successfully]
+
+
+================================================================
+RUN 2/10 | MODE: reverse | SEED: 0x87755ce464a2ad7a
+================================================================
+====================================================
+TestU01 Simulation Harness Target: RCFPRNG_PRE [32-bit] [Bit-Reversed]
+Initialization Seed Vector: 0x87755ce464a2ad7a (9760809903406099834)
+Seeding Source: Command-Line Parameter
+====================================================
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting SmallCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,    d = 1073741824,    t = 2,    p = 1
+
+
+      Number of cells = d^t = 1152921504606846976
+      Lambda = Poisson mean =      27.1051
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :      27.11
+Total observed number                 :     310
+p-value of test                       :1.5e-207    *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.21
+
+Generator state:
+
+
+
+
+***********************************************************
+Test sknuth_Collision calling smultin_Multinomial
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smultin_Multinomial test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,   d = 65536,   t =  2,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =         4294967296
+       Expected number per cell =  1 /  858.99346
+       EColl = n^2 / (2k) =  2910.383046
+       Hashing =   TRUE
+
+       Collision test,    Mu =      2909.2534,    Sigma =    53.8957
+
+-----------------------------------------------
+Test Results for Collisions
+
+Expected number of collisions = Mu    :     2909.25
+Observed number of collisions         :     2992
+p-value of test                       :    0.06
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :       4289970288
+  j =  1                              :          4994016
+  j =  2                              :             2992
+  j =  3                              :                0
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.10
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_Gap test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 22,   Alpha =        0,   Beta  = 0.00390625
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 1114
+Chi-square statistic                  : 2008.25
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.94
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_SimpPoker test:
+-----------------------------------------------
+   N =  1,  n = 400000,  r = 24,   d =   64,   k =   64
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   19
+Chi-square statistic                  :   14.69
+p-value of test                       :    0.74
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.73
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_CouponCollector test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 26,   d =   16
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   44
+Chi-square statistic                  :   42.98
+p-value of test                       :    0.52
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.63
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_MaxOft test:
+-----------------------------------------------
+   N =  1,  n = 2000000,  r =  0,   d = 100000,   t =  6
+
+      Number of categories = 100000
+      Expected number per category  = 20.00
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 99999
+Chi-square statistic                  : 1.01e+5
+p-value of test                       :    0.01
+
+
+-----------------------------------------------
+Anderson-Darling statistic            :    0.86
+p-value of test                       :    0.14
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.55
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 27,  k = 256,  Alpha =      0,  Beta =  0.125
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   41
+Chi-square statistic                  :   56.58
+p-value of test                       :    0.05
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.01
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 20000,  r = 20,    s = 10,    L = 60,    k = 60
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    3
+Chi-square statistic                  :    0.97
+p-value of test                       :    0.81
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.53
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 20,   s = 10,   L = 300,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 2209
+Chi-square statistic                  : 2206.03
+p-value of test                       :    0.51
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.07
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 1000000,  r =  0,   s = 30,   L0 =  150,   L1 =  150
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   47.48
+p-value of test                       :    0.65
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   35.55
+p-value of test                       :    0.96
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :   75
+ChiSquare statistic                   :   77.97
+p-value of test                       :    0.38
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   44
+ChiSquare statistic                   :   54.93
+p-value of test                       :    0.12
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   26
+ChiSquare statistic                   :   24.47
+p-value of test                       :    0.55
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.73
+
+Generator state:
+
+
+
+
+
+========= Summary results of SmallCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        RCFPRNG_PRE [32-bit] [Bit-Reversed]
+ Number of statistics:  15
+ Total CPU time:   00:00:08.57
+ The following tests gave p-values outside [0.001, 0.9990]:
+ (eps  means a value < 1.0e-300):
+ (eps1 means a value < 1.0e-15):
+
+       Test                          p-value
+ ----------------------------------------------
+  1  BirthdaySpacings              1.5e-207
+  3  Gap                              eps  
+ ----------------------------------------------
+ All other tests were passed
+
+
+
+
+[Simulation Run Executed Successfully]
+
+
+================================================================
+RUN 3/10 | MODE: reverse | SEED: 0x6ec7ed9dde9f7598
+================================================================
+====================================================
+TestU01 Simulation Harness Target: RCFPRNG_PRE [32-bit] [Bit-Reversed]
+Initialization Seed Vector: 0x6ec7ed9dde9f7598 (7982610126838134168)
+Seeding Source: Command-Line Parameter
+====================================================
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting SmallCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,    d = 1073741824,    t = 2,    p = 1
+
+
+      Number of cells = d^t = 1152921504606846976
+      Lambda = Poisson mean =      27.1051
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :      27.11
+Total observed number                 :      89
+p-value of test                       : 5.1e-21    *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.18
+
+Generator state:
+
+
+
+
+***********************************************************
+Test sknuth_Collision calling smultin_Multinomial
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smultin_Multinomial test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,   d = 65536,   t =  2,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =         4294967296
+       Expected number per cell =  1 /  858.99346
+       EColl = n^2 / (2k) =  2910.383046
+       Hashing =   TRUE
+
+       Collision test,    Mu =      2909.2534,    Sigma =    53.8957
+
+-----------------------------------------------
+Test Results for Collisions
+
+Expected number of collisions = Mu    :     2909.25
+Observed number of collisions         :     2984
+p-value of test                       :    0.08
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :       4289970280
+  j =  1                              :          4994033
+  j =  2                              :             2982
+  j =  3                              :                1
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.12
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_Gap test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 22,   Alpha =        0,   Beta  = 0.00390625
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 1114
+Chi-square statistic                  : 2048.82
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.89
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_SimpPoker test:
+-----------------------------------------------
+   N =  1,  n = 400000,  r = 24,   d =   64,   k =   64
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   19
+Chi-square statistic                  :   13.07
+p-value of test                       :    0.84
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.75
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_CouponCollector test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 26,   d =   16
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   44
+Chi-square statistic                  :   60.94
+p-value of test                       :    0.05
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.62
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_MaxOft test:
+-----------------------------------------------
+   N =  1,  n = 2000000,  r =  0,   d = 100000,   t =  6
+
+      Number of categories = 100000
+      Expected number per category  = 20.00
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 99999
+Chi-square statistic                  : 1.00e+5
+p-value of test                       :    0.15
+
+
+-----------------------------------------------
+Anderson-Darling statistic            :    0.22
+p-value of test                       :    0.78
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.53
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 27,  k = 256,  Alpha =      0,  Beta =  0.125
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   41
+Chi-square statistic                  :   46.79
+p-value of test                       :    0.25
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.90
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 20000,  r = 20,    s = 10,    L = 60,    k = 60
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    3
+Chi-square statistic                  :    0.57
+p-value of test                       :    0.90
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.46
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 20,   s = 10,   L = 300,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 2209
+Chi-square statistic                  : 2140.97
+p-value of test                       :    0.85
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.99
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 1000000,  r =  0,   s = 30,   L0 =  150,   L1 =  150
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   43.55
+p-value of test                       :    0.79
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   52.15
+p-value of test                       :    0.47
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :   75
+ChiSquare statistic                   :   67.51
+p-value of test                       :    0.72
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   44
+ChiSquare statistic                   :   39.32
+p-value of test                       :    0.67
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   26
+ChiSquare statistic                   :   28.36
+p-value of test                       :    0.34
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.67
+
+Generator state:
+
+
+
+
+
+========= Summary results of SmallCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        RCFPRNG_PRE [32-bit] [Bit-Reversed]
+ Number of statistics:  15
+ Total CPU time:   00:00:08.15
+ The following tests gave p-values outside [0.001, 0.9990]:
+ (eps  means a value < 1.0e-300):
+ (eps1 means a value < 1.0e-15):
+
+       Test                          p-value
+ ----------------------------------------------
+  1  BirthdaySpacings               5.1e-21
+  3  Gap                              eps  
+ ----------------------------------------------
+ All other tests were passed
+
+
+
+
+[Simulation Run Executed Successfully]
+
+
+================================================================
+RUN 4/10 | MODE: reverse | SEED: 0xee35ba83f1add745
+================================================================
+====================================================
+TestU01 Simulation Harness Target: RCFPRNG_PRE [32-bit] [Bit-Reversed]
+Initialization Seed Vector: 0xee35ba83f1add745 (17164830630650697541)
+Seeding Source: Command-Line Parameter
+====================================================
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting SmallCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,    d = 1073741824,    t = 2,    p = 1
+
+
+      Number of cells = d^t = 1152921504606846976
+      Lambda = Poisson mean =      27.1051
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :      27.11
+Total observed number                 :     142
+p-value of test                       : 2.4e-54    *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.14
+
+Generator state:
+
+
+
+
+***********************************************************
+Test sknuth_Collision calling smultin_Multinomial
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smultin_Multinomial test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,   d = 65536,   t =  2,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =         4294967296
+       Expected number per cell =  1 /  858.99346
+       EColl = n^2 / (2k) =  2910.383046
+       Hashing =   TRUE
+
+       Collision test,    Mu =      2909.2534,    Sigma =    53.8957
+
+-----------------------------------------------
+Test Results for Collisions
+
+Expected number of collisions = Mu    :     2909.25
+Observed number of collisions         :     2988
+p-value of test                       :    0.07
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :       4289970284
+  j =  1                              :          4994024
+  j =  2                              :             2988
+  j =  3                              :                0
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.04
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_Gap test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 22,   Alpha =        0,   Beta  = 0.00390625
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 1114
+Chi-square statistic                  :75228.36
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.95
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_SimpPoker test:
+-----------------------------------------------
+   N =  1,  n = 400000,  r = 24,   d =   64,   k =   64
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   19
+Chi-square statistic                  :  152.53
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.74
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_CouponCollector test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 26,   d =   16
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   44
+Chi-square statistic                  : 1340.08
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.62
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_MaxOft test:
+-----------------------------------------------
+   N =  1,  n = 2000000,  r =  0,   d = 100000,   t =  6
+
+      Number of categories = 100000
+      Expected number per category  = 20.00
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 99999
+Chi-square statistic                  : 1.64e+6
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+Anderson-Darling statistic            :1.07e-14
+p-value of test                       : 1 - 1.1e-14    *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.49
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 27,  k = 256,  Alpha =      0,  Beta =  0.125
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   41
+Chi-square statistic                  :  273.61
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.91
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 20000,  r = 20,    s = 10,    L = 60,    k = 60
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    3
+Chi-square statistic                  :    1.84
+p-value of test                       :    0.61
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.54
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 20,   s = 10,   L = 300,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 2209
+Chi-square statistic                  : 9327.84
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.04
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 1000000,  r =  0,   s = 30,   L0 =  150,   L1 =  150
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   88.82
+p-value of test                       :  1.1e-3
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :  110.80
+p-value of test                       :  3.9e-6    *****
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :   75
+ChiSquare statistic                   :   71.02
+p-value of test                       :    0.61
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   44
+ChiSquare statistic                   :   44.46
+p-value of test                       :    0.45
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   26
+ChiSquare statistic                   :   32.38
+p-value of test                       :    0.18
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.73
+
+Generator state:
+
+
+
+
+
+========= Summary results of SmallCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        RCFPRNG_PRE [32-bit] [Bit-Reversed]
+ Number of statistics:  15
+ Total CPU time:   00:00:08.23
+ The following tests gave p-values outside [0.001, 0.9990]:
+ (eps  means a value < 1.0e-300):
+ (eps1 means a value < 1.0e-15):
+
+       Test                          p-value
+ ----------------------------------------------
+  1  BirthdaySpacings               2.4e-54
+  3  Gap                              eps  
+  4  SimpPoker                        eps  
+  5  CouponCollector                  eps  
+  6  MaxOft                           eps  
+  6  MaxOft AD                      1 - 1.1e-14
+  7  WeightDistrib                    eps  
+  9  HammingIndep                     eps  
+ 10  RandomWalk1 M                   3.9e-6
+ ----------------------------------------------
+ All other tests were passed
+
+
+
+
+[Simulation Run Executed Successfully]
+
+
+================================================================
+RUN 5/10 | MODE: reverse | SEED: 0xd0ff51415d1df552
+================================================================
+====================================================
+TestU01 Simulation Harness Target: RCFPRNG_PRE [32-bit] [Bit-Reversed]
+Initialization Seed Vector: 0xd0ff51415d1df552 (15059845020127196498)
+Seeding Source: Command-Line Parameter
+====================================================
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting SmallCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,    d = 1073741824,    t = 2,    p = 1
+
+
+      Number of cells = d^t = 1152921504606846976
+      Lambda = Poisson mean =      27.1051
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :      27.11
+Total observed number                 : 2900152
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.91
+
+Generator state:
+
+
+
+
+***********************************************************
+Test sknuth_Collision calling smultin_Multinomial
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smultin_Multinomial test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,   d = 65536,   t =  2,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =         4294967296
+       Expected number per cell =  1 /  858.99346
+       EColl = n^2 / (2k) =  2910.383046
+       Hashing =   TRUE
+
+       Collision test,    Mu =      2909.2534,    Sigma =    53.8957
+
+-----------------------------------------------
+Test Results for Collisions
+
+Expected number of collisions = Mu    :     2909.25
+Observed number of collisions         :  3377817
+p-value of test                       :   eps      *****
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :       4293345113
+  j =  1                              :                0
+  j =  2                              :                0
+  j =  3                              :          1489381
+  j =  4                              :           132506
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.85
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_Gap test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 22,   Alpha =        0,   Beta  = 0.00390625
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 1114
+Chi-square statistic                  :35832.42
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.94
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_SimpPoker test:
+-----------------------------------------------
+   N =  1,  n = 400000,  r = 24,   d =   64,   k =   64
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   19
+Chi-square statistic                  :   45.91
+p-value of test                       :  5.1e-4    *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.75
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_CouponCollector test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 26,   d =   16
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   44
+Chi-square statistic                  :  543.32
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.64
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_MaxOft test:
+-----------------------------------------------
+   N =  1,  n = 2000000,  r =  0,   d = 100000,   t =  6
+
+      Number of categories = 100000
+      Expected number per category  = 20.00
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 99999
+Chi-square statistic                  : 5.86e+5
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+Anderson-Darling statistic            :   0.031
+p-value of test                       :    0.97
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.56
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 27,  k = 256,  Alpha =      0,  Beta =  0.125
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   41
+Chi-square statistic                  :  120.65
+p-value of test                       : 9.0e-10    *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.94
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 20000,  r = 20,    s = 10,    L = 60,    k = 60
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    3
+Chi-square statistic                  :    1.45
+p-value of test                       :    0.69
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.49
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 20,   s = 10,   L = 300,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 2209
+Chi-square statistic                  : 2412.23
+p-value of test                       :  1.4e-3
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.01
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 1000000,  r =  0,   s = 30,   L0 =  150,   L1 =  150
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   59.17
+p-value of test                       :    0.23
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   77.77
+p-value of test                       :    0.01
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :   75
+ChiSquare statistic                   :   79.05
+p-value of test                       :    0.35
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   44
+ChiSquare statistic                   :   33.03
+p-value of test                       :    0.89
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   26
+ChiSquare statistic                   :   18.10
+p-value of test                       :    0.87
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.71
+
+Generator state:
+
+
+
+
+
+========= Summary results of SmallCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        RCFPRNG_PRE [32-bit] [Bit-Reversed]
+ Number of statistics:  15
+ Total CPU time:   00:00:07.83
+ The following tests gave p-values outside [0.001, 0.9990]:
+ (eps  means a value < 1.0e-300):
+ (eps1 means a value < 1.0e-15):
+
+       Test                          p-value
+ ----------------------------------------------
+  1  BirthdaySpacings                 eps  
+  2  Collision                        eps  
+  3  Gap                              eps  
+  4  SimpPoker                       5.1e-4
+  5  CouponCollector                  eps  
+  6  MaxOft                           eps  
+  7  WeightDistrib                  9.0e-10
+ ----------------------------------------------
+ All other tests were passed
+
+
+
+
+[Simulation Run Executed Successfully]
+
+
+================================================================
+RUN 6/10 | MODE: reverse | SEED: 0x43a6f0a688cf151b
+================================================================
+====================================================
+TestU01 Simulation Harness Target: RCFPRNG_PRE [32-bit] [Bit-Reversed]
+Initialization Seed Vector: 0x43a6f0a688cf151b (4874848244725650715)
+Seeding Source: Command-Line Parameter
+====================================================
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting SmallCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,    d = 1073741824,    t = 2,    p = 1
+
+
+      Number of cells = d^t = 1152921504606846976
+      Lambda = Poisson mean =      27.1051
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :      27.11
+Total observed number                 :     144
+p-value of test                       : 8.6e-56    *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.15
+
+Generator state:
+
+
+
+
+***********************************************************
+Test sknuth_Collision calling smultin_Multinomial
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smultin_Multinomial test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,   d = 65536,   t =  2,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =         4294967296
+       Expected number per cell =  1 /  858.99346
+       EColl = n^2 / (2k) =  2910.383046
+       Hashing =   TRUE
+
+       Collision test,    Mu =      2909.2534,    Sigma =    53.8957
+
+-----------------------------------------------
+Test Results for Collisions
+
+Expected number of collisions = Mu    :     2909.25
+Observed number of collisions         :     2851
+p-value of test                       :    0.86
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :       4289970147
+  j =  1                              :          4994298
+  j =  2                              :             2851
+  j =  3                              :                0
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.08
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_Gap test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 22,   Alpha =        0,   Beta  = 0.00390625
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 1114
+Chi-square statistic                  : 1131.86
+p-value of test                       :    0.35
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.96
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_SimpPoker test:
+-----------------------------------------------
+   N =  1,  n = 400000,  r = 24,   d =   64,   k =   64
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   19
+Chi-square statistic                  :   20.98
+p-value of test                       :    0.34
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.81
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_CouponCollector test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 26,   d =   16
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   44
+Chi-square statistic                  :   78.36
+p-value of test                       :  1.1e-3
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.67
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_MaxOft test:
+-----------------------------------------------
+   N =  1,  n = 2000000,  r =  0,   d = 100000,   t =  6
+
+      Number of categories = 100000
+      Expected number per category  = 20.00
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 99999
+Chi-square statistic                  :99514.50
+p-value of test                       :    0.86
+
+
+-----------------------------------------------
+Anderson-Darling statistic            :    0.77
+p-value of test                       :    0.23
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.61
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 27,  k = 256,  Alpha =      0,  Beta =  0.125
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   41
+Chi-square statistic                  :   34.13
+p-value of test                       :    0.77
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.01
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 20000,  r = 20,    s = 10,    L = 60,    k = 60
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    3
+Chi-square statistic                  :    4.85
+p-value of test                       :    0.18
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.51
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 20,   s = 10,   L = 300,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 2209
+Chi-square statistic                  : 2201.92
+p-value of test                       :    0.54
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.09
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 1000000,  r =  0,   s = 30,   L0 =  150,   L1 =  150
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   41.91
+p-value of test                       :    0.84
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   50.20
+p-value of test                       :    0.54
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :   75
+ChiSquare statistic                   :   58.55
+p-value of test                       :    0.92
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   44
+ChiSquare statistic                   :   30.01
+p-value of test                       :    0.95
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   26
+ChiSquare statistic                   :   24.16
+p-value of test                       :    0.57
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.73
+
+Generator state:
+
+
+
+
+
+========= Summary results of SmallCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        RCFPRNG_PRE [32-bit] [Bit-Reversed]
+ Number of statistics:  15
+ Total CPU time:   00:00:08.68
+ The following tests gave p-values outside [0.001, 0.9990]:
+ (eps  means a value < 1.0e-300):
+ (eps1 means a value < 1.0e-15):
+
+       Test                          p-value
+ ----------------------------------------------
+  1  BirthdaySpacings               8.6e-56
+ ----------------------------------------------
+ All other tests were passed
+
+
+
+
+[Simulation Run Executed Successfully]
+
+
+================================================================
+RUN 7/10 | MODE: reverse | SEED: 0x870233f0e991e0e9
+================================================================
+====================================================
+TestU01 Simulation Harness Target: RCFPRNG_PRE [32-bit] [Bit-Reversed]
+Initialization Seed Vector: 0x870233f0e991e0e9 (9728395254877511913)
+Seeding Source: Command-Line Parameter
+====================================================
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting SmallCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,    d = 1073741824,    t = 2,    p = 1
+
+
+      Number of cells = d^t = 1152921504606846976
+      Lambda = Poisson mean =      27.1051
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :      27.11
+Total observed number                 :     111
+p-value of test                       : 1.5e-33    *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.19
+
+Generator state:
+
+
+
+
+***********************************************************
+Test sknuth_Collision calling smultin_Multinomial
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smultin_Multinomial test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,   d = 65536,   t =  2,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =         4294967296
+       Expected number per cell =  1 /  858.99346
+       EColl = n^2 / (2k) =  2910.383046
+       Hashing =   TRUE
+
+       Collision test,    Mu =      2909.2534,    Sigma =    53.8957
+
+-----------------------------------------------
+Test Results for Collisions
+
+Expected number of collisions = Mu    :     2909.25
+Observed number of collisions         :     2932
+p-value of test                       :    0.34
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :       4289970228
+  j =  1                              :          4994139
+  j =  2                              :             2926
+  j =  3                              :                3
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.08
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_Gap test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 22,   Alpha =        0,   Beta  = 0.00390625
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 1114
+Chi-square statistic                  : 8484.33
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.99
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_SimpPoker test:
+-----------------------------------------------
+   N =  1,  n = 400000,  r = 24,   d =   64,   k =   64
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   19
+Chi-square statistic                  :   34.88
+p-value of test                       :    0.01
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.79
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_CouponCollector test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 26,   d =   16
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   44
+Chi-square statistic                  :  149.45
+p-value of test                       : 2.1e-13    *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.59
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_MaxOft test:
+-----------------------------------------------
+   N =  1,  n = 2000000,  r =  0,   d = 100000,   t =  6
+
+      Number of categories = 100000
+      Expected number per category  = 20.00
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 99999
+Chi-square statistic                  : 2.45e+5
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+Anderson-Darling statistic            : 1.00e-6
+p-value of test                       : 1 -  1.0e-6    *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.50
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 27,  k = 256,  Alpha =      0,  Beta =  0.125
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   41
+Chi-square statistic                  :   37.17
+p-value of test                       :    0.64
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.87
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 20000,  r = 20,    s = 10,    L = 60,    k = 60
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    3
+Chi-square statistic                  :   17.90
+p-value of test                       :  4.6e-4    *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.45
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 20,   s = 10,   L = 300,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 2209
+Chi-square statistic                  : 2972.27
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.94
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 1000000,  r =  0,   s = 30,   L0 =  150,   L1 =  150
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   58.54
+p-value of test                       :    0.25
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   54.98
+p-value of test                       :    0.36
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :   75
+ChiSquare statistic                   :   90.38
+p-value of test                       :    0.11
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   44
+ChiSquare statistic                   :   37.01
+p-value of test                       :    0.76
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   26
+ChiSquare statistic                   :   34.85
+p-value of test                       :    0.11
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.65
+
+Generator state:
+
+
+
+
+
+========= Summary results of SmallCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        RCFPRNG_PRE [32-bit] [Bit-Reversed]
+ Number of statistics:  15
+ Total CPU time:   00:00:08.08
+ The following tests gave p-values outside [0.001, 0.9990]:
+ (eps  means a value < 1.0e-300):
+ (eps1 means a value < 1.0e-15):
+
+       Test                          p-value
+ ----------------------------------------------
+  1  BirthdaySpacings               1.5e-33
+  3  Gap                              eps  
+  5  CouponCollector                2.1e-13
+  6  MaxOft                           eps  
+  6  MaxOft AD                      1 -  1.0e-6
+  8  MatrixRank                      4.6e-4
+  9  HammingIndep                     eps  
+ ----------------------------------------------
+ All other tests were passed
+
+
+
+
+[Simulation Run Executed Successfully]
+
+
+================================================================
+RUN 8/10 | MODE: reverse | SEED: 0x14644ba4d120a3bf
+================================================================
+====================================================
+TestU01 Simulation Harness Target: RCFPRNG_PRE [32-bit] [Bit-Reversed]
+Initialization Seed Vector: 0x14644ba4d120a3bf (1469382549684921279)
+Seeding Source: Command-Line Parameter
+====================================================
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting SmallCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,    d = 1073741824,    t = 2,    p = 1
+
+
+      Number of cells = d^t = 1152921504606846976
+      Lambda = Poisson mean =      27.1051
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :      27.11
+Total observed number                 :     100
+p-value of test                       : 5.0e-27    *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.06
+
+Generator state:
+
+
+
+
+***********************************************************
+Test sknuth_Collision calling smultin_Multinomial
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smultin_Multinomial test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,   d = 65536,   t =  2,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =         4294967296
+       Expected number per cell =  1 /  858.99346
+       EColl = n^2 / (2k) =  2910.383046
+       Hashing =   TRUE
+
+       Collision test,    Mu =      2909.2534,    Sigma =    53.8957
+
+-----------------------------------------------
+Test Results for Collisions
+
+Expected number of collisions = Mu    :     2909.25
+Observed number of collisions         :     2825
+p-value of test                       :    0.94
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :       4289970121
+  j =  1                              :          4994352
+  j =  2                              :             2821
+  j =  3                              :                2
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.29
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_Gap test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 22,   Alpha =        0,   Beta  = 0.00390625
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 1114
+Chi-square statistic                  : 6365.98
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.87
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_SimpPoker test:
+-----------------------------------------------
+   N =  1,  n = 400000,  r = 24,   d =   64,   k =   64
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   19
+Chi-square statistic                  :   30.75
+p-value of test                       :    0.04
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.70
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_CouponCollector test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 26,   d =   16
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   44
+Chi-square statistic                  :  339.41
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.60
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_MaxOft test:
+-----------------------------------------------
+   N =  1,  n = 2000000,  r =  0,   d = 100000,   t =  6
+
+      Number of categories = 100000
+      Expected number per category  = 20.00
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 99999
+Chi-square statistic                  : 2.66e+5
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+Anderson-Darling statistic            :   0.017
+p-value of test                       :    0.98
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.54
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 27,  k = 256,  Alpha =      0,  Beta =  0.125
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   41
+Chi-square statistic                  :  113.15
+p-value of test                       :  1.1e-8    *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.87
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 20000,  r = 20,    s = 10,    L = 60,    k = 60
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    3
+Chi-square statistic                  :    4.22
+p-value of test                       :    0.24
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.45
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 20,   s = 10,   L = 300,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 2209
+Chi-square statistic                  : 2315.58
+p-value of test                       :    0.06
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.94
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 1000000,  r =  0,   s = 30,   L0 =  150,   L1 =  150
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   67.08
+p-value of test                       :    0.08
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   58.45
+p-value of test                       :    0.25
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :   75
+ChiSquare statistic                   :   77.78
+p-value of test                       :    0.39
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   44
+ChiSquare statistic                   :   46.25
+p-value of test                       :    0.38
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   26
+ChiSquare statistic                   :   27.09
+p-value of test                       :    0.40
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.65
+
+Generator state:
+
+
+
+
+
+========= Summary results of SmallCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        RCFPRNG_PRE [32-bit] [Bit-Reversed]
+ Number of statistics:  15
+ Total CPU time:   00:00:08.00
+ The following tests gave p-values outside [0.001, 0.9990]:
+ (eps  means a value < 1.0e-300):
+ (eps1 means a value < 1.0e-15):
+
+       Test                          p-value
+ ----------------------------------------------
+  1  BirthdaySpacings               5.0e-27
+  3  Gap                              eps  
+  5  CouponCollector                  eps  
+  6  MaxOft                           eps  
+  7  WeightDistrib                   1.1e-8
+ ----------------------------------------------
+ All other tests were passed
+
+
+
+
+[Simulation Run Executed Successfully]
+
+
+================================================================
+RUN 9/10 | MODE: reverse | SEED: 0xa69980a65ff0a16c
+================================================================
+====================================================
+TestU01 Simulation Harness Target: RCFPRNG_PRE [32-bit] [Bit-Reversed]
+Initialization Seed Vector: 0xa69980a65ff0a16c (12004767733795299692)
+Seeding Source: Command-Line Parameter
+====================================================
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting SmallCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,    d = 1073741824,    t = 2,    p = 1
+
+
+      Number of cells = d^t = 1152921504606846976
+      Lambda = Poisson mean =      27.1051
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :      27.11
+Total observed number                 :     136
+p-value of test                       : 4.5e-50    *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.06
+
+Generator state:
+
+
+
+
+***********************************************************
+Test sknuth_Collision calling smultin_Multinomial
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smultin_Multinomial test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,   d = 65536,   t =  2,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =         4294967296
+       Expected number per cell =  1 /  858.99346
+       EColl = n^2 / (2k) =  2910.383046
+       Hashing =   TRUE
+
+       Collision test,    Mu =      2909.2534,    Sigma =    53.8957
+
+-----------------------------------------------
+Test Results for Collisions
+
+Expected number of collisions = Mu    :     2909.25
+Observed number of collisions         :     2902
+p-value of test                       :    0.55
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :       4289970198
+  j =  1                              :          4994199
+  j =  2                              :             2896
+  j =  3                              :                3
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.28
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_Gap test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 22,   Alpha =        0,   Beta  = 0.00390625
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 1114
+Chi-square statistic                  : 1700.66
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.87
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_SimpPoker test:
+-----------------------------------------------
+   N =  1,  n = 400000,  r = 24,   d =   64,   k =   64
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   19
+Chi-square statistic                  :   18.65
+p-value of test                       :    0.48
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.70
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_CouponCollector test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 26,   d =   16
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   44
+Chi-square statistic                  :   40.83
+p-value of test                       :    0.61
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.60
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_MaxOft test:
+-----------------------------------------------
+   N =  1,  n = 2000000,  r =  0,   d = 100000,   t =  6
+
+      Number of categories = 100000
+      Expected number per category  = 20.00
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 99999
+Chi-square statistic                  : 1.00e+5
+p-value of test                       :    0.40
+
+
+-----------------------------------------------
+Anderson-Darling statistic            :    0.95
+p-value of test                       :    0.05
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.50
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 27,  k = 256,  Alpha =      0,  Beta =  0.125
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   41
+Chi-square statistic                  :   48.84
+p-value of test                       :    0.19
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.87
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 20000,  r = 20,    s = 10,    L = 60,    k = 60
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    3
+Chi-square statistic                  :    0.82
+p-value of test                       :    0.85
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.43
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 20,   s = 10,   L = 300,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 2209
+Chi-square statistic                  : 2174.86
+p-value of test                       :    0.69
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.94
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 1000000,  r =  0,   s = 30,   L0 =  150,   L1 =  150
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   52.16
+p-value of test                       :    0.47
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   41.14
+p-value of test                       :    0.86
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :   75
+ChiSquare statistic                   :   59.76
+p-value of test                       :    0.90
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   44
+ChiSquare statistic                   :   51.77
+p-value of test                       :    0.20
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   26
+ChiSquare statistic                   :   25.66
+p-value of test                       :    0.48
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.63
+
+Generator state:
+
+
+
+
+
+========= Summary results of SmallCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        RCFPRNG_PRE [32-bit] [Bit-Reversed]
+ Number of statistics:  15
+ Total CPU time:   00:00:07.93
+ The following tests gave p-values outside [0.001, 0.9990]:
+ (eps  means a value < 1.0e-300):
+ (eps1 means a value < 1.0e-15):
+
+       Test                          p-value
+ ----------------------------------------------
+  1  BirthdaySpacings               4.5e-50
+  3  Gap                              eps  
+ ----------------------------------------------
+ All other tests were passed
+
+
+
+
+[Simulation Run Executed Successfully]
+
+
+================================================================
+RUN 10/10 | MODE: reverse | SEED: 0x6947f4b6718a3973
+================================================================
+====================================================
+TestU01 Simulation Harness Target: RCFPRNG_PRE [32-bit] [Bit-Reversed]
+Initialization Seed Vector: 0x6947f4b6718a3973 (7586301161754999155)
+Seeding Source: Command-Line Parameter
+====================================================
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting SmallCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,    d = 1073741824,    t = 2,    p = 1
+
+
+      Number of cells = d^t = 1152921504606846976
+      Lambda = Poisson mean =      27.1051
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :      27.11
+Total observed number                 :      99
+p-value of test                       : 1.8e-26    *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.06
+
+Generator state:
+
+
+
+
+***********************************************************
+Test sknuth_Collision calling smultin_Multinomial
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smultin_Multinomial test:
+-----------------------------------------------
+   N =  1,  n = 5000000,  r =  0,   d = 65536,   t =  2,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =         4294967296
+       Expected number per cell =  1 /  858.99346
+       EColl = n^2 / (2k) =  2910.383046
+       Hashing =   TRUE
+
+       Collision test,    Mu =      2909.2534,    Sigma =    53.8957
+
+-----------------------------------------------
+Test Results for Collisions
+
+Expected number of collisions = Mu    :     2909.25
+Observed number of collisions         :     2818
+p-value of test                       :    0.95
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :       4289970114
+  j =  1                              :          4994364
+  j =  2                              :             2818
+  j =  3                              :                0
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:00:01.29
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_Gap test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 22,   Alpha =        0,   Beta  = 0.00390625
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 1114
+Chi-square statistic                  :10208.87
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.87
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_SimpPoker test:
+-----------------------------------------------
+   N =  1,  n = 400000,  r = 24,   d =   64,   k =   64
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   19
+Chi-square statistic                  :   19.43
+p-value of test                       :    0.43
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.69
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_CouponCollector test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 26,   d =   16
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   44
+Chi-square statistic                  :  162.71
+p-value of test                       : 1.6e-15    *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.60
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sknuth_MaxOft test:
+-----------------------------------------------
+   N =  1,  n = 2000000,  r =  0,   d = 100000,   t =  6
+
+      Number of categories = 100000
+      Expected number per category  = 20.00
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 99999
+Chi-square statistic                  : 1.71e+5
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+Anderson-Darling statistic            :    0.27
+p-value of test                       :    0.73
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.51
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 200000,  r = 27,  k = 256,  Alpha =      0,  Beta =  0.125
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   41
+Chi-square statistic                  :   71.71
+p-value of test                       :  2.1e-3
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.87
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 20000,  r = 20,    s = 10,    L = 60,    k = 60
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    3
+Chi-square statistic                  :    5.23
+p-value of test                       :    0.16
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.43
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 500000,  r = 20,   s = 10,   L = 300,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 2209
+Chi-square statistic                  : 2155.84
+p-value of test                       :    0.79
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.95
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = blue, Linux
+
+RCFPRNG_PRE [32-bit] [Bit-Reversed]
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 1000000,  r =  0,   s = 30,   L0 =  150,   L1 =  150
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   46.14
+p-value of test                       :    0.70
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   52
+ChiSquare statistic                   :   38.14
+p-value of test                       :    0.92
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :   75
+ChiSquare statistic                   :   66.63
+p-value of test                       :    0.74
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   44
+ChiSquare statistic                   :   38.20
+p-value of test                       :    0.72
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   26
+ChiSquare statistic                   :   14.38
+p-value of test                       :    0.97
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:00.63
+
+Generator state:
+
+
+
+
+
+========= Summary results of SmallCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        RCFPRNG_PRE [32-bit] [Bit-Reversed]
+ Number of statistics:  15
+ Total CPU time:   00:00:07.99
+ The following tests gave p-values outside [0.001, 0.9990]:
+ (eps  means a value < 1.0e-300):
+ (eps1 means a value < 1.0e-15):
+
+       Test                          p-value
+ ----------------------------------------------
+  1  BirthdaySpacings               1.8e-26
+  3  Gap                              eps  
+  5  CouponCollector                1.6e-15
+  6  MaxOft                           eps  
+ ----------------------------------------------
+ All other tests were passed
+
+
+
+
+[Simulation Run Executed Successfully]
+
+
