@@ -47,7 +47,6 @@ struct ComprehensiveTelemetry {
     uint64_t seed;
     size_t linear_complexity;
     double steps_to_saturation;             // 1-indexed step count for 128-bit state to saturate (64-bit Hamming)
-    double discrete_lyapunov_nats_per_step; // Empirical state-space growth rate: ln(64) / steps
     double mean_hamming_distance;           // Consecutive output Hamming delta (Ideal: 32.0 for 64-bit outputs)
     double monobit_z_score;                 // Standard normal Z ~ N(0,1); |Z| < 1.96 at 95% confidence
     double execution_time_ms;
@@ -231,7 +230,7 @@ int main(int argc, char* argv[]) {
     completed_samples.store(0, std::memory_order_relaxed);
 
     std::cout << "====================================================================\n";
-    std::cout << "  RCFPRNG ADVANCED TELEMETRY & CHAOS VALIDATION SUITE\n";
+    std::cout << "  RCFPRNG ADVANCED TELEMETRY & DIFFUSION VALIDATION SUITE\n";
     std::cout << "====================================================================\n\n";
     std::cout << "[*] Architecture: Second-Order Map (Direct State Perturbation)\n";
     std::cout << "[*] Compute Threads Deployed: " << cfg.num_threads << "\n";
@@ -334,12 +333,6 @@ int main(int argc, char* argv[]) {
                 }
             }
 
-            // Finite-time discrete Lyapunov exponent in 128-bit state space: ln(64 / 1) / T_sat
-            double lyapunov_estimate = 0.0;
-            if (steps_to_entropy_saturation >= 1.0) {
-                lyapunov_estimate = std::log(64.0) / steps_to_entropy_saturation;
-            }
-
             // --- METRIC 2 & 3: ROLLING BIT-ENTROPY & DYNAMICAL UNIFORMITY DIAGNOSTICS ---
             RCFPRNG stats_gen;
             stats_gen.seed_rcf(current_seed);
@@ -386,7 +379,6 @@ int main(int argc, char* argv[]) {
                 current_seed,
                 lin_complexity,
                 steps_to_entropy_saturation,
-                lyapunov_estimate,
                 mean_hamming,
                 monobit_z,
                 ms.count(),
@@ -432,9 +424,9 @@ int main(int argc, char* argv[]) {
         return 1;
     }
     csv_file << std::setprecision(9);
-    csv_file << "Seed,StreamSaturationSteps,DiscreteLyapunovNats,LinearComplexity,MeanHammingDistance,MonobitZScore,ExecTimeMS\n";
+    csv_file << "Seed,StreamSaturationSteps,LinearComplexity,MeanHammingDistance,MonobitZScore,ExecTimeMS\n";
 
-    double avg_time = 0.0, avg_lc = 0.0, avg_sat = 0.0, avg_lyap = 0.0, avg_ham = 0.0, avg_abs_z = 0.0;
+    double avg_time = 0.0, avg_lc = 0.0, avg_sat = 0.0, avg_ham = 0.0, avg_abs_z = 0.0;
     size_t failed_avalanches = 0;
     size_t monobit_passes = 0;
     std::array<double, CURVE_STEPS> mean_state_curve{};
@@ -455,7 +447,6 @@ int main(int argc, char* argv[]) {
             failed_avalanches++;
         } else {
             avg_sat += run.steps_to_saturation;
-            avg_lyap += run.discrete_lyapunov_nats_per_step;
         }
 
         for (size_t k = 0; k < CURVE_STEPS; ++k) {
@@ -465,7 +456,6 @@ int main(int argc, char* argv[]) {
 
         csv_file << run.seed << ","
                  << run.steps_to_saturation << ","
-                 << run.discrete_lyapunov_nats_per_step << ","
                  << run.linear_complexity << ","
                  << run.mean_hamming_distance << ","
                  << run.monobit_z_score << ","
@@ -520,7 +510,6 @@ int main(int argc, char* argv[]) {
 
     if (valid_sat_samples > 0) {
         avg_sat /= static_cast<double>(valid_sat_samples);
-        avg_lyap /= static_cast<double>(valid_sat_samples);
     }
 
     std::cout << "[+] Comprehensive matrix saved to: " << cfg.report_csv << "\n";
@@ -531,7 +520,6 @@ int main(int argc, char* argv[]) {
     std::cout << "  - Total Stream Iterations Verified:    " << results.size() << "\n";
     std::cout << "  - Mean Linear Complexity Estimate:     " << std::fixed << std::setprecision(4) << avg_lc << " (Ideal: 5000.0000)\n";
     std::cout << "  - Mean Step Count to Saturation:       " << avg_sat << " steps\n";
-    std::cout << "  - Mean Discrete Lyapunov Estimate:     " << avg_lyap << " nats/step\n";
     std::cout << "  - Chaotic Avalanche Saturation Failures: " << failed_avalanches << "\n";
     std::cout << "  - Output Hamming Distance Delta:       " << avg_ham << " (Ideal: 32.0000)\n";
     std::cout << "  - Mean Absolute Monobit Z-Score:       " << avg_abs_z << " (Ideal E[|Z|]: 0.7979)\n";

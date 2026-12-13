@@ -29,9 +29,8 @@ Each row represents one independent 10,000-step trajectory initialized from a de
 
 * **`Seed`**: 64-bit unsigned integer seed used for the trajectory.
 * **`StreamSaturationSteps`**: 1-indexed iteration count required for the 16-step rolling mean of the 128-bit internal state Hamming distance to reach `58.5` bits (`-1` if saturation does not occur within `5,000` steps).
-* **`DiscreteLyapunovNats`**: Empirical finite-time discrete Lyapunov growth rate in nats/step, computed as $\ln(64) / T_{\text{sat}}$.
 * **`LinearComplexity`**: Exact GF(2) linear complexity ($L$) over 10,000 consecutive outputs, evaluated via bit-packed Berlekamp–Massey across rotated bit lanes (`global_sample_idx & 63`).
-* **`MeanHammingDistance`**: Mean Hamming distance between consecutive 64-bit outputs across all 10,000 steps (ideal: `32.0`).
+* **`MeanHammingDistance`**: Mean Hamming distance between consecutive 64-bit outputs across all `9,999` consecutive pairs in a 10,000-step trajectory (ideal: `32.0`).
 * **`MonobitZScore`**: Standard normal $Z$-score ($Z \sim \mathcal{N}(0,1)$) measuring bit-balance across all $640,000$ observed bits per trajectory.
 * **`ExecTimeMS`**: Wall-clock computation time per trajectory in milliseconds.
 
@@ -40,12 +39,13 @@ Aggregates ensemble mean and two-pass sample standard deviation across all $N$ t
 
 * **`Step`**: Map iteration step after perturbation (`0` = pre-step initial perturbation; `1..20` = post-step iterations).
 * **`MeanStateHamming` / `StdDevStateHamming`**: Ensemble mean and sample standard deviation of Hamming distance in the 128-bit internal state space (`Step 0 = 1.0`, saturating near `64.0`).
-* **`MeanOutputHamming` / `StdDevOutputHamming`**: Ensemble mean and sample standard deviation of Hamming distance in the 64-bit output space (`Step 0 = 0.0`, saturating near `32.0`).
+* **`MeanOutputHamming` / `StdDevOutputHamming`**: Ensemble mean and sample standard deviation of Hamming distance in the 64-bit output space (`Step 0 = 0.0`, landing at `32.0` on Step `1`).
 
 ## Figure Generation
 
 Run the R visualization script after executing `./telemetry` to render publication-ready figures (`linear_complexity_dist.{eps,pdf,tiff}` and `avalanche_divergence_curve.{eps,pdf,tiff}`):
 
 ```bash
-Rscript plot_telemetry.R
+Rscript telemetry.R
 ```
+

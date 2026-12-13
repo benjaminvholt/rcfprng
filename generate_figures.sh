@@ -4,13 +4,13 @@ cd "$(dirname "${BASH_SOURCE[0]}")"
 
 # ==============================================================================
 # Master Reproduction & Figure Generation Script
-# By default, compiles and executes all C++ numerical simulations (~30-40 min)
+# By default, compiles and executes all C++ numerical simulations (~5-10 min)
 # to regenerate every CSV dataset from scratch before rendering all publication
 # graphics (.eps, .pdf, .tiff).
 #
 # Usage:
 #   chmod +x generate_figures.sh
-#   ./generate_figures.sh            # Full end-to-end simulation + figures (~30-40 min)
+#   ./generate_figures.sh            # Full end-to-end simulation + figures (~5-10 min)
 #   ./generate_figures.sh --from-csv # Fast mode: render figures from committed CSVs (<30s)
 # ==============================================================================
 
@@ -65,7 +65,7 @@ echo "=================================================================="
 if [[ "$FROM_CSV" -eq 1 ]]; then
     echo "Reproducing All Manuscript Figures from Committed CSV Datasets"
 else
-    echo "Running Full End-to-End Simulation & Figure Pipeline (~30-40 min)"
+    echo "Running Full End-to-End Simulation & Figure Pipeline (~5-10 min)"
     echo "(Tip: Pass --from-csv to render plots from existing CSVs in <30s)"
 fi
 echo "=================================================================="

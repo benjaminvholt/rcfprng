@@ -34,7 +34,6 @@ valid_sat <- df[df$StreamSaturationSteps >= 0, ]
 mean_lc <- mean(df$LinearComplexity)
 var_lc <- var(df$LinearComplexity)
 mean_sat_steps <- if (nrow(valid_sat) > 0) mean(valid_sat$StreamSaturationSteps) else NA
-mean_lyap_nats <- if (nrow(valid_sat) > 0) mean(valid_sat$DiscreteLyapunovNats) else NA
 failed_avalanches <- sum(df$StreamSaturationSteps < 0)
 mean_hamming <- mean(df$MeanHammingDistance)
 sd_hamming <- sd(df$MeanHammingDistance)
@@ -49,9 +48,9 @@ cat(sprintf("Linear Complexity Variance     : %.4f (Theoretical ideal: 1.0617)\n
 cat(sprintf("Minimum Observed Complexity    : %d\n", min(df$LinearComplexity)))
 cat(sprintf("Maximum Observed Complexity    : %d\n", max(df$LinearComplexity)))
 cat(sprintf("Mean Steps to Saturation       : %.4f steps\n", mean_sat_steps))
-cat(sprintf("Mean Discrete Lyapunov (λ)     : %.4f nats/step\n", mean_lyap_nats))
 cat(sprintf("Avalanche Saturation Failures  : %d\n", failed_avalanches))
-cat(sprintf("Mean Output Hamming Delta      : %.4f ± %.4f bits (Ideal: 32.0000 ± 0.0566)\n", mean_hamming, sd_hamming))
+cat(sprintf("Mean Output Hamming Delta      : %.4f ± %.4f bits (Ideal: 32.0000 ± %.4f)\n",
+            mean_hamming, sd_hamming, sqrt(16 / (M_len - 1))))
 cat(sprintf("Mean Abs. Monobit Z-Score      : %.4f (Ideal: < 1.96)\n", mean(abs(df$MonobitZScore))))
 cat(sprintf("Mean Execution Speed per Seed  : %.2f ms\n", mean(df$ExecTimeMS)))
 cat("====================================================================\n\n")
@@ -87,8 +86,8 @@ peak_bin_y <- max(as.numeric(hist_counts))
 plot_lc <- ggplot(df, aes(x = LinearComplexity)) +
     geom_histogram(binwidth = 1, fill = "#1f77b4", color = "white", alpha = 0.85) +
     geom_vline(xintercept = mean_lc, color = "#d62728", linetype = "dashed", linewidth = 0.5) +
-    annotate("text", x = mean_lc + 0.5, y = peak_bin_y * 0.88, 
-             label = sprintf("Mean\nL = %.3f", mean_lc), 
+    annotate("text", x = mean_lc + 0.5, y = peak_bin_y * 0.88,
+             label = sprintf("Mean\nL = %.3f", mean_lc),
              color = "#d62728", family = "Helvetica", size = 2.5, hjust = 0) +
     labs(
         x = "Linear Complexity Value (L)",
@@ -96,7 +95,7 @@ plot_lc <- ggplot(df, aes(x = LinearComplexity)) +
     ) +
     scale_x_continuous(breaks = seq(4994, 5008, by = 2)) +
     theme_publication() +
-    coord_cartesian(clip = "off") + 
+    coord_cartesian(clip = "off") +
     theme(plot.margin = margin(4, 14, 4, 4))
 
 # --- Linear Complexity Histogram Export Pipelines (3.37 in Single-Column Scale) ---
@@ -130,13 +129,9 @@ plot_avalanche <- ggplot(df_curve, aes(x = Step, y = PlotMean)) +
     geom_ribbon(aes(ymin = Lower, ymax = Upper), fill = "#1f77b4", alpha = 0.20) +
     geom_line(color = "#1f77b4", linewidth = 0.7) +
     geom_point(color = "#1f77b4", size = 1.2) +
-    annotate("text", x = max(df_curve$Step), y = 37.2, 
-             label = "Ideal Avalanche Saturation (32 bits)", 
+    annotate("text", x = max(df_curve$Step), y = 37.2,
+             label = "Ideal Avalanche Saturation (32 bits)",
              color = "#d62728", family = "Helvetica", size = 2.3, hjust = 1, vjust = 0) +
-    annotate("text", x = max(df_curve$Step), y = 6.0, 
-             label = sprintf("Saturation: %.2f steps\nDiscrete λ = %.3f nats/step", 
-                             mean_sat_steps, mean_lyap_nats), 
-             color = "black", family = "Helvetica", size = 2.4, hjust = 1, vjust = 0) +
     labs(
         x = "Map Iteration Step After 1-Bit State Flip",
         y = "Mean Hamming Distance (bits)"
@@ -156,4 +151,3 @@ print(plot_avalanche)
 dev.off()
 
 cat("[+] Complete: All figures successfully generated.\n")
-
